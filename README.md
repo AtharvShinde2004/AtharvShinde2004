@@ -1,11 +1,21 @@
 <h1 align="center">Hi 👋, I'm Atharv Shinde</h1>
-<h3 align="center">Founder Of TechCognita | Developer | Educator</h3>
+<h3 align="center">Full Stack Developer | React · TypeScript · Node.js · Python | Founder of TechCognita</h3>
+
+## Full-stack projects
+
+| Project | What to try | Stack |
+| --- | --- | --- |
+| [FareGrid](https://faregrid-atharv.vercel.app) · [Code](https://github.com/AtharvShinde2004/Myprojects/tree/main/faregrid) | Schedule a cab, see the fare and try double-booking the same vehicle. | React, TypeScript, Node.js |
+| [BriefIndex](https://briefindex-atharv.vercel.app) · [Code](https://github.com/AtharvShinde2004/Myprojects/tree/main/briefindex) | Search a document collection, compare matching modes and export citations. | React, FastAPI, SQLite FTS5 |
+
+Both demos run without sign-up. Each project includes setup instructions, API examples and automated tests.
+
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=atharvshinde2004&label=Profile%20views&color=0e75b6&style=flat" alt="atharvshinde2004" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=atharvshinde2004" alt="atharvshinde2004" /></a> </p>
 
-- 👨‍💻 All of my projects are available at [www.techcognita.com/projects](www.techcognita.com/projects)
+- 👨‍💻 More projects at [www.techcognita.com/projects](https://www.techcognita.com/projects)
 
 - 📝 I regularly write articles on [https://blog.techcognita.com/](https://blog.techcognita.com/)
 
