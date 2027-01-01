@@ -6,6 +6,13 @@ I build web applications for small businesses, from cab booking flows to tools t
 
 ## Featured projects
 
+[![TenantFlow · Multi-tenant sales CRM](assets/tenantflow.svg)](https://tenantflow-atharv.vercel.app)
+
+**Next.js · TypeScript · NestJS**　[Open CRM ↗](https://tenantflow-atharv.vercel.app)　·　[Source & tests](https://github.com/AtharvShinde2004/tenantflow)
+
+Invite a teammate, change their permissions and try editing the same deal from two sessions. TenantFlow checks workspace membership and rejects stale edits before they overwrite someone else’s work.
+
+
 <table>
 <tr>
 <td width="50%" valign="top">
