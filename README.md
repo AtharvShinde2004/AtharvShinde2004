@@ -1,29 +1,37 @@
-<h1 align="center">Hi 👋, I'm Atharv Shinde</h1>
-<h3 align="center">Full Stack Developer | React · TypeScript · Node.js · Python | Founder of TechCognita</h3>
+![Atharv Shinde — Full Stack Developer](./assets/profile-header.svg)
 
-## Full-stack projects
+**Open to full-stack developer roles** · Thane, India · [LinkedIn](https://linkedin.com/in/atharvshinde212022) · [Email](mailto:founder@techcognita.com) · [TechCognita](https://www.techcognita.com/)
 
-| Project | What to try | Stack |
-| --- | --- | --- |
-| [FareGrid](https://faregrid-atharv.vercel.app) · [Code](https://github.com/AtharvShinde2004/Myprojects/tree/main/faregrid) | Schedule a cab, see the fare and try double-booking the same vehicle. | React, TypeScript, Node.js |
-| [BriefIndex](https://briefindex-atharv.vercel.app) · [Code](https://github.com/AtharvShinde2004/Myprojects/tree/main/briefindex) | Search a document collection, compare matching modes and export citations. | React, FastAPI, SQLite FTS5 |
+I build web applications for businesses, from booking flows to tools that help teams find information. I run TechCognita and previously taught programming to over 100 students.
 
-Both demos run without sign-up. Each project includes setup instructions, API examples and automated tests.
+## Projects you can try
 
+### 01  /  FareGrid
+**React · TypeScript · Node.js** &nbsp; [Live demo ↗](https://faregrid-atharv.vercel.app) · [Source and tests](https://github.com/AtharvShinde2004/Myprojects/tree/main/faregrid)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=atharvshinde2004&label=Profile%20views&color=0e75b6&style=flat" alt="atharvshinde2004" /> </p>
+Plan a day of cab bookings across Maharashtra. Add the suggested trip twice to see how the API prevents overlapping bookings. The fare estimate and fleet timeline update after each accepted trip.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=atharvshinde2004" alt="atharvshinde2004" /></a> </p>
+### 02  /  BriefIndex
+**React · FastAPI · SQLite FTS5** &nbsp; [Live demo ↗](https://briefindex-atharv.vercel.app) · [Source and tests](https://github.com/AtharvShinde2004/Myprojects/tree/main/briefindex)
 
-- 👨‍💻 More projects at [www.techcognita.com/projects](https://www.techcognita.com/projects)
+Find evidence in a collection of short documents. Search for **damaged goods**, switch on **Match all terms**, then export the matching citation. The search engine ranks passages using BM25.
 
-- 📝 I regularly write articles on [https://blog.techcognita.com/](https://blog.techcognita.com/)
+### 03  /  Signal
+**Service monitoring · Data visualization** &nbsp; [Dashboard ↗](https://atharvshinde2004.github.io/signal-service-dashboard/) · [Source](https://github.com/AtharvShinde2004/signal-service-dashboard)
 
-- 💬 Ask me about **App Dev, Web Dev**
+Compare latency and error rates across eight services using a month of historical data.
 
-- 📫 How to reach me **founder@techcognita.com**
+## Tools I work with
 
-### Blogs posts
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, Tailwind CSS |
+| APIs and data | Node.js, Express, FastAPI, PostgreSQL, MongoDB |
+| Retrieval and automation | Python, LangChain, n8n, webhooks |
+| Delivery | Docker, GitHub Actions, Coolify, Vercel |
+
+## Recent writing
+
 <!-- BLOG-POST-LIST:START -->
 - [Technical Debt vs Velocity: Frameworks for Prioritizing Refactoring in Fast-Growing Startups in 2026](https://blog.techcognita.com/2026/10/technical-debt-vs-velocity-frameworks.html)
 - [Fine-Tuning LLMs with LoRA and QLoRA on Custom Datasets: An Engineering Blueprint for 2026](https://blog.techcognita.com/2026/10/fine-tuning-llms-with-lora-and-qlora-on.html)
@@ -31,22 +39,4 @@ Both demos run without sign-up. Each project includes setup instructions, API ex
 - [UPI 2.0 &amp; Recurring Mandates: Architecting Automated Subscription Billing for the Modern India &lpar;2026&rpar;](https://blog.techcognita.com/2026/10/upi-20-recurring-mandates-architecting.html)
 <!-- BLOG-POST-LIST:END -->
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/atharvshinde2004" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="atharvshinde2004" height="30" width="40" /></a>
-<a href="https://twitter.com/techcognita" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="techcognita" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/atharvshinde212022" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="atharvshinde212022" height="30" width="40" /></a>
-<a href="https://instagram.com/atharvashinde_2004" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="atharvashinde_2004" height="30" width="40" /></a>
-<a href="https://youtube.com/@techcognita?si=74JBq6nM5TQuHUAh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="techcognita" height="30" width="40" /></a>
-<a href="https://discord.gg/57n8PkNbaP" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="57n8PkNbaP" height="30" width="40" /></a>
-<a href="/https://blog.techcognita.com/feeds/posts/default" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="https://blog.techcognita.com/feeds/posts/default" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jekyllrb.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jekyllrb/jekyllrb-icon.svg" alt="jekyll" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=atharvshinde2004&show_icons=true&locale=en&layout=compact" alt="atharvshinde2004" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=atharvshinde2004&show_icons=true&locale=en" alt="atharvshinde2004" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=atharvshinde2004&" alt="atharvshinde2004" /></p>
+[Blog](https://blog.techcognita.com/) · [DEV](https://dev.to/atharvshinde2004) · [YouTube](https://youtube.com/@techcognita) · [X](https://twitter.com/techcognita)
