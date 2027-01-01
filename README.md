@@ -1,36 +1,49 @@
-![Atharv Shinde — Full Stack Developer](./assets/profile-header.svg)
+![Atharv Shinde · Full Stack Developer · Thane, India](assets/profile-header.svg)
 
-**Open to full-stack developer roles** · Thane, India · [LinkedIn](https://linkedin.com/in/atharvshinde212022) · [Email](mailto:founder@techcognita.com) · [TechCognita](https://www.techcognita.com/)
+<p align="center"><a href="https://linkedin.com/in/atharvshinde212022"><b>LinkedIn</b></a>　 ·　 <a href="mailto:founder@techcognita.com"><b>Email me</b></a>　 ·　 <a href="https://www.techcognita.com"><b>TechCognita</b></a>　 ·　 <a href="https://blog.techcognita.com"><b>Engineering blog</b></a></p>
 
-I build web applications for businesses, from booking flows to tools that help teams find information. I run TechCognita and previously taught programming to over 100 students.
+I build web applications for small businesses, from cab booking flows to tools that help teams search their documents. Before running TechCognita, I taught programming to over 100 students.
 
-## Projects you can try
+## Featured projects
 
-### 01  /  FareGrid
-**React · TypeScript · Node.js** &nbsp; [Live demo ↗](https://faregrid-atharv.vercel.app) · [Source and tests](https://github.com/AtharvShinde2004/Myprojects/tree/main/faregrid)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Plan a day of cab bookings across Maharashtra. Add the suggested trip twice to see how the API prevents overlapping bookings. The fare estimate and fleet timeline update after each accepted trip.
+<a href="https://faregrid-atharv.vercel.app"><img width="100%" alt="FareGrid fleet schedule preview" src="assets/faregrid.svg"></a>
 
-### 02  /  BriefIndex
-**React · FastAPI · SQLite FTS5** &nbsp; [Live demo ↗](https://briefindex-atharv.vercel.app) · [Source and tests](https://github.com/AtharvShinde2004/Myprojects/tree/main/briefindex)
+**React · TypeScript · Node.js**
 
-Find evidence in a collection of short documents. Search for **damaged goods**, switch on **Match all terms**, then export the matching citation. The search engine ranks passages using BM25.
+Plan a fleet’s day, estimate fares and catch overlapping trips before dispatch.
 
-### 03  /  Signal
-**Service monitoring · Data visualization** &nbsp; [Dashboard ↗](https://atharvshinde2004.github.io/signal-service-dashboard/) · [Source](https://github.com/AtharvShinde2004/signal-service-dashboard)
+[Open demo ↗](https://faregrid-atharv.vercel.app)  ·  [Code & tests](https://github.com/AtharvShinde2004/faregrid)
 
-Compare latency and error rates across eight services using a month of historical data.
+</td>
+<td width="50%" valign="top">
 
-## Tools I work with
+<a href="https://briefindex-atharv.vercel.app"><img width="100%" alt="BriefIndex search result preview" src="assets/briefindex.svg"></a>
 
-| Area | Technologies |
-| --- | --- |
-| Frontend | React, Next.js, TypeScript, Tailwind CSS |
-| APIs and data | Node.js, Express, FastAPI, PostgreSQL, MongoDB |
-| Retrieval and automation | Python, LangChain, n8n, webhooks |
-| Delivery | Docker, GitHub Actions, Coolify, Vercel |
+**React · FastAPI · SQLite FTS5**
 
-## Recent writing
+Rank document passages with BM25, inspect the source and export citations.
+
+[Open demo ↗](https://briefindex-atharv.vercel.app)  ·  [Code & tests](https://github.com/AtharvShinde2004/briefindex)
+
+</td>
+</tr>
+</table>
+
+**Also live**　[Signal ↗](https://atharvshinde2004.github.io/signal-service-dashboard/)　Compare latency and error rates across eight services.　[Source](https://github.com/AtharvShinde2004/signal-service-dashboard)
+
+## Toolkit
+
+| Frontend | Backend | Data | Delivery |
+| --- | --- | --- | --- |
+| TypeScript · React | Node.js · Express | PostgreSQL · SQLite | Docker · Coolify |
+| Next.js · Tailwind | Python · FastAPI | MongoDB · Prisma | GitHub Actions · Vercel |
+
+<details>
+<summary><b>Recent writing</b></summary>
 
 <!-- BLOG-POST-LIST:START -->
 - [Technical Debt vs Velocity: Frameworks for Prioritizing Refactoring in Fast-Growing Startups in 2026](https://blog.techcognita.com/2026/10/technical-debt-vs-velocity-frameworks.html)
@@ -39,4 +52,6 @@ Compare latency and error rates across eight services using a month of historica
 - [UPI 2.0 &amp; Recurring Mandates: Architecting Automated Subscription Billing for the Modern India &lpar;2026&rpar;](https://blog.techcognita.com/2026/10/upi-20-recurring-mandates-architecting.html)
 <!-- BLOG-POST-LIST:END -->
 
-[Blog](https://blog.techcognita.com/) · [DEV](https://dev.to/atharvshinde2004) · [YouTube](https://youtube.com/@techcognita) · [X](https://twitter.com/techcognita)
+</details>
+
+<p align="center"><a href="https://dev.to/atharvshinde2004">DEV</a>　 ·　 <a href="https://youtube.com/@techcognita">YouTube</a>　 ·　 <a href="https://twitter.com/techcognita">X</a></p>

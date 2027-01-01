@@ -1,18 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 264" width="1100" height="264" role="img" aria-label="Atharv Shinde, full stack developer">
-<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#406273"/></pattern></defs>
-<rect width="1100" height="264" rx="22" fill="#0d1e2b"/>
-<path d="M600 0H1078Q1100 0 1100 22V242Q1100 264 1078 264H600Z" fill="url(#dots)"/>
-<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
-<path d="M684 192h76l120-120h148" stroke="#6ce6c5"/>
-<path d="M716 72h70l120 120h102" stroke="#a698ff"/>
-<path d="M870 132h112" stroke="#ffb260"/>
-</g>
-<g fill="#0d1e2b" stroke-width="5">
-<circle cx="684" cy="192" r="10" stroke="#6ce6c5"/><circle cx="1028" cy="72" r="10" stroke="#6ce6c5"/>
-<circle cx="716" cy="72" r="10" stroke="#a698ff"/><circle cx="1008" cy="192" r="10" stroke="#a698ff"/>
-<circle cx="982" cy="132" r="10" stroke="#ffb260"/>
-</g>
-<g font-family="Arial, sans-serif" x="52">
-<text x="52" y="65" fill="#6ce6c5" font-size="18" letter-spacing="4" font-weight="bold">FULL STACK DEVELOPER</text>
-<text x="48" y="151" font-size="75" font-weight="bold" letter-spacing="-3" fill="#ffffff">Atharv Shinde</text>
-<text x="52" y="209" fill="#c6d7e5" font-size="25">Web applications · Search · Automation</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="Arial, sans-serif"><rect x="0" y="0" width="1200" height="320" rx="24" fill="#101827"/><defs><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#2b364d"/></pattern></defs><rect x="720" y="0" width="480" height="320" rx="22" fill="url(#grid)"/><path d="M765 216l163 -80 171 80 -171 80Z" fill="#101827" fill-opacity=".8" stroke="#65efcf" stroke-width="3"/><path d="M765 192l163 -80 171 80 -171 80Z" fill="#101827" fill-opacity=".8" stroke="#6bcec6" stroke-width="3"/><path d="M765 168l163 -80 171 80 -171 80Z" fill="#101827" fill-opacity=".8" stroke="#7da2cb" stroke-width="3"/><path d="M765 144l163 -80 171 80 -171 80Z" fill="#101827" fill-opacity=".8" stroke="#9989e1" stroke-width="3"/><path d="M765 120l163 -80 171 80 -171 80Z" fill="#263451" fill-opacity=".8" stroke="#c6b5ff" stroke-width="3"/><g transform="translate(928 120) scale(1 .58) rotate(-22)"><text x="-65" y="28" font-size="86" fill="#65efcf" font-weight="700">&lt;/&gt;</text></g><rect x="54" y="39" width="302" height="40" rx="20" fill="#173739"/><circle cx="78" cy="59" r="6" fill="#65efcf"/><text x="96" y="66" font-size="19" fill="#65efcf" font-weight="700">OPEN TO FULL-STACK ROLES</text><text x="50" y="173" font-size="86" fill="white" font-weight="700">Atharv Shinde</text><text x="55" y="229" font-size="34" fill="#c6b5ff" font-weight="600">Full Stack Developer</text><text x="56" y="275" font-size="23" fill="#c1cada" font-weight="400">Thane, India     /     Founder at TechCognita</text></svg>
