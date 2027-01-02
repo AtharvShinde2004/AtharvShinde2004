@@ -46,8 +46,8 @@ Rank document passages with BM25, inspect the source and export citations.
 
 | Pull request | Change | Verification |
 | --- | --- | --- |
-| [MemoBox #197](https://github.com/study8677/memobox/pull/197) | Added the input filename to Python CLI validation errors so users can identify the failing task file. | 16 new regression cases · 358 tests passed |
-| [KUBEI SkillProof #3](https://github.com/yurii0621/KUBEI-SkillProof/pull/3) | Linked the detail dialog to its dynamic heading so assistive technology can identify the selected skill. | Served HTML regression test · 37 tests passed |
+| **Merged** · [MemoBox #197](https://github.com/study8677/memobox/pull/197) | Added the input filename to Python CLI validation errors so users can identify the failing task file. | 16 new regression cases · 358 tests passed |
+| **Submitted** · [KUBEI SkillProof #3](https://github.com/yurii0621/KUBEI-SkillProof/pull/3) | Linked the detail dialog to its dynamic heading so assistive technology can identify the selected skill. | Served HTML regression test · 37 tests passed |
 
 [Track my submitted pull requests on GitHub ↗](https://github.com/pulls?q=is%3Apr+author%3AAtharvShinde2004)
 
